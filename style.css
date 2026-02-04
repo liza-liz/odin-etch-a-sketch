@@ -1,3 +1,25 @@
 body {
+    margin: 5%;
+}
+.container {
+    border: 1px solid green;
+    padding: 1px;
     display: flex;
+    flex-flow: column;
+    height: 90vh;
+}
+
+.row {
+    border: 1px solid blue;
+    padding: 5px;
+    display: flex;
+    flex-flow: row wrap;
+    flex: 1;
+}
+
+.column {
+    border: 1px solid red;
+    text-align: center;
+    align-content: center;
+    flex: 1;
 }
